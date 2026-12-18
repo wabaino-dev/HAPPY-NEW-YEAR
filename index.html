@@ -1,0 +1,1490 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy New Year 2027 | A New Beginning</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #070910;
+    color: white;
+    font-family: 'DM Sans', sans-serif;
+    overflow-x: hidden;
+}
+
+:root {
+    --gold: #e7c77b;
+    --light-gold: #fff0bb;
+    --muted: #aab0c0;
+    --serif: 'Playfair Display', serif;
+}
+
+/* BACKGROUND */
+
+.background {
+    position: fixed;
+    inset: 0;
+    z-index: -5;
+    background:
+    radial-gradient(ellipse at 50% 0%, #26334e 0%, #101522 40%, #070910 80%);
+}
+
+.background-glow {
+    position: fixed;
+    width: 700px;
+    height: 700px;
+    top: -350px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #d9b76a;
+    filter: blur(200px);
+    opacity: .12;
+    z-index: -4;
+}
+
+.ambient-glow {
+    position: fixed;
+    width: 400px;
+    height: 400px;
+    bottom: -200px;
+    right: -150px;
+    background: #4168a8;
+    filter: blur(180px);
+    opacity: .18;
+    z-index: -4;
+}
+
+.stars {
+    position: fixed;
+    inset: 0;
+    z-index: -3;
+    pointer-events: none;
+    background-image:
+        radial-gradient(white 1px, transparent 1px),
+        radial-gradient(#d9c58d 1px, transparent 1px);
+    background-size: 75px 75px, 125px 125px;
+    opacity: .35;
+    animation: starMove 60s linear infinite;
+}
+
+@keyframes starMove {
+    to {
+        transform: translateY(-250px);
+    }
+}
+
+/* NAVIGATION */
+
+.navbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 28px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 10;
+}
+
+.logo {
+    font-family: var(--serif);
+    font-size: 24px;
+    color: var(--gold);
+}
+
+.logo span {
+    color: white;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #c4c9d3;
+    text-decoration: none;
+    font-size: 13px;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.nav-button {
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    padding: 10px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 150px 25px 100px;
+    position: relative;
+}
+
+.hero-content {
+    max-width: 1000px;
+    animation: fadeUp 1.5s ease both;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.eyebrow {
+    font-size: 12px;
+    letter-spacing: 6px;
+    color: var(--gold);
+    margin-bottom: 35px;
+}
+
+.hero-title {
+    font-family: var(--serif);
+    font-size: clamp(48px, 10vw, 115px);
+    line-height: 1.1;
+    font-weight: 400;
+    letter-spacing: -3px;
+}
+
+.line-one {
+    display: block;
+}
+
+.line-two {
+    display: block;
+    color: var(--gold);
+    text-shadow: 0 0 40px #e7c77b30;
+}
+
+.hero-description {
+    max-width: 650px;
+    margin: 35px auto 0;
+    color: #c1c8d4;
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+.hero-description span {
+    color: var(--light-gold);
+}
+
+.hero-wish {
+    margin-top: 18px;
+    color: #8f9aab;
+    font-size: 14px;
+}
+
+/* COUNTDOWN */
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin-top: 55px;
+}
+
+.count-item {
+    min-width: 70px;
+}
+
+.count-number {
+    font-family: var(--serif);
+    font-size: 38px;
+    color: var(--light-gold);
+}
+
+.count-label {
+    margin-top: 10px;
+    font-size: 10px;
+    color: #8993a5;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+/* BUTTONS */
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 45px;
+}
+
+.primary-button {
+    padding: 16px 30px;
+    border-radius: 40px;
+    background: linear-gradient(135deg, #f0d89b, #c8a75e);
+    color: #10131b;
+    font-weight: 700;
+    font-size: 13px;
+    border: none;
+    cursor: pointer;
+    transition: .4s;
+}
+
+.primary-button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 40px #e7c77b25;
+}
+
+.secondary-button {
+    padding: 16px 30px;
+    border-radius: 40px;
+    border: 1px solid #6d7381;
+    color: white;
+    font-size: 13px;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.secondary-button:hover {
+    border-color: var(--gold);
+    color: var(--gold);
+}
+
+.hero-bottom {
+    position: absolute;
+    bottom: 35px;
+    width: 100%;
+    left: 0;
+    text-align: center;
+    color: #657083;
+    font-size: 10px;
+    letter-spacing: 4px;
+}
+
+.scroll-line {
+    width: 1px;
+    height: 35px;
+    background: linear-gradient(to bottom, #e7c77b, transparent);
+    margin: 15px auto 0;
+}
+
+/* SECTION DIVIDER */
+
+.section-divider {
+    width: 80%;
+    height: 1px;
+    margin: 0 auto;
+    background: linear-gradient(to right, transparent, #d9bf7c55, transparent);
+}
+
+/* GENERAL SECTIONS */
+
+.message-section {
+    padding: 130px 25px;
+    text-align: center;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.section-label {
+    font-size: 11px;
+    letter-spacing: 5px;
+    color: var(--gold);
+    margin-bottom: 30px;
+}
+
+.section-title {
+    font-family: var(--serif);
+    font-size: clamp(35px, 6vw, 65px);
+    font-weight: 400;
+    line-height: 1.4;
+}
+
+.section-title span {
+    color: var(--gold);
+}
+
+.section-text {
+    max-width: 700px;
+    margin: 30px auto 0;
+    color: #aab2c2;
+    line-height: 2;
+    font-size: 16px;
+}
+
+/* EMOTIONAL QUOTE */
+
+.emotional-section {
+    padding: 140px 25px;
+    text-align: center;
+    background: linear-gradient(180deg, transparent, #151c2a55, transparent);
+}
+
+.quote-mark {
+    font-family: var(--serif);
+    font-size: 100px;
+    color: #d9bf7c;
+    line-height: .8;
+}
+
+.emotional-text {
+    max-width: 850px;
+    margin: 30px auto;
+    font-family: var(--serif);
+    font-size: clamp(30px, 5vw, 58px);
+    line-height: 1.5;
+    font-weight: 400;
+}
+
+.emotional-text span {
+    color: var(--gold);
+}
+
+.emotional-subtitle {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 25px;
+    font-style: italic;
+    color: #aab2c2;
+    margin-top: 25px;
+}
+
+/* LIFE SECTION */
+
+.life-section {
+    padding: 120px 8%;
+    text-align: center;
+}
+
+.life-heading {
+    font-family: var(--serif);
+    font-size: clamp(35px, 6vw, 60px);
+    font-weight: 400;
+}
+
+.life-heading span {
+    color: var(--gold);
+}
+
+.life-paragraph {
+    max-width: 800px;
+    margin: 35px auto;
+    color: #adb6c5;
+    font-size: 17px;
+    line-height: 2.1;
+}
+
+.life-quote {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 35px;
+    font-style: italic;
+    color: #e8d4a3;
+    margin-top: 55px;
+}
+
+/* LOVE SECTION */
+
+.love-section {
+    padding: 140px 25px;
+    text-align: center;
+    position: relative;
+}
+
+.love-title {
+    font-family: var(--serif);
+    font-size: clamp(40px, 7vw, 75px);
+    font-weight: 400;
+}
+
+.love-title span {
+    color: #e8a8b8;
+}
+
+.love-text {
+    max-width: 750px;
+    margin: 35px auto;
+    color: #b6bdcb;
+    font-size: 17px;
+    line-height: 2.1;
+}
+
+.heart-symbol {
+    color: #e8a8b8;
+    font-size: 45px;
+    margin-bottom: 30px;
+    animation: heartBeat 2s ease-in-out infinite;
+}
+
+@keyframes heartBeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.12);
+    }
+}
+
+/* FRIENDSHIP */
+
+.friend-section {
+    padding: 130px 25px;
+    text-align: center;
+    background: linear-gradient(180deg, transparent, #17203366, transparent);
+}
+
+.friend-title {
+    font-family: var(--serif);
+    font-size: clamp(35px, 6vw, 65px);
+    font-weight: 400;
+}
+
+.friend-title span {
+    color: #a6c9ef;
+}
+
+.friend-text {
+    max-width: 750px;
+    margin: 35px auto;
+    color: #b1b9c8;
+    line-height: 2.1;
+    font-size: 17px;
+}
+
+.friend-quote {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+    font-style: italic;
+    color: #c9dcf3;
+    margin-top: 45px;
+}
+
+/* FAMILY */
+
+.family-section {
+    padding: 120px 25px;
+    text-align: center;
+}
+
+.family-title {
+    font-family: var(--serif);
+    font-size: clamp(35px, 6vw, 65px);
+    font-weight: 400;
+}
+
+.family-title span {
+    color: var(--gold);
+}
+
+.family-text {
+    max-width: 750px;
+    margin: 35px auto;
+    color: #b1b9c8;
+    line-height: 2.1;
+    font-size: 17px;
+}
+
+/* WISHES */
+
+.wishes-section {
+    padding: 110px 8%;
+    text-align: center;
+}
+
+.wishes-heading {
+    font-family: var(--serif);
+    font-size: clamp(35px, 6vw, 55px);
+    font-weight: 400;
+}
+
+.wishes-heading span {
+    color: var(--gold);
+}
+
+.wishes-subtitle {
+    color: #929bac;
+    font-size: 15px;
+    margin-top: 20px;
+}
+
+.wishes-list {
+    max-width: 850px;
+    margin: 65px auto 0;
+    text-align: left;
+}
+
+.wish-line {
+    padding: 25px 0;
+    border-bottom: 1px solid #ffffff12;
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.wish-number {
+    font-family: var(--serif);
+    font-size: 20px;
+    color: var(--gold);
+}
+
+.wish-text {
+    font-family: var(--serif);
+    font-size: 23px;
+    line-height: 1.6;
+    color: #dce0e9;
+}
+
+/* FINAL */
+
+.final-section {
+    padding: 140px 25px;
+    text-align: center;
+}
+
+.final-title {
+    font-family: var(--serif);
+    font-size: clamp(45px, 8vw, 85px);
+    color: var(--gold);
+    font-weight: 400;
+}
+
+.final-description {
+    max-width: 650px;
+    margin: 30px auto;
+    line-height: 2;
+    color: #b5bdcb;
+    font-size: 16px;
+}
+
+.final-signature {
+    font-family: var(--serif);
+    font-style: italic;
+    color: #e4cf9b;
+    font-size: 22px;
+    margin-top: 35px;
+}
+
+/* FOOTER */
+
+.footer {
+    padding: 35px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid #ffffff12;
+}
+
+.footer-text {
+    color: #727e91;
+    font-size: 11px;
+}
+
+.footer-brand {
+    color: var(--gold);
+    font-family: var(--serif);
+    font-size: 18px;
+}
+
+/* SCROLL ANIMATION */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 1.1s ease, transform 1.1s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* BIRDS */
+
+.bird-layer {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 3;
+}
+
+.bird-flock {
+    position: absolute;
+    top: 17%;
+    left: -250px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    animation: birdsFly 25s linear infinite;
+}
+
+.bird {
+    width: 35px;
+    height: 25px;
+    position: relative;
+    opacity: .7;
+}
+
+.bird::before,
+.bird::after {
+    content: "";
+    position: absolute;
+    top: 10px;
+    width: 20px;
+    height: 8px;
+    border-top: 2px solid #e4e7ee;
+    border-radius: 50%;
+}
+
+.bird::before {
+    left: 0;
+    transform: rotate(25deg);
+    animation: wingLeft .7s ease-in-out infinite alternate;
+}
+
+.bird::after {
+    right: 0;
+    transform: rotate(-25deg);
+    animation: wingRight .7s ease-in-out infinite alternate;
+}
+
+.bird:nth-child(2) {
+    transform: scale(.7) translateY(20px);
+}
+
+.bird:nth-child(3) {
+    transform: scale(1.2) translateY(-15px);
+}
+
+.bird:nth-child(4) {
+    transform: scale(.8) translateY(10px);
+}
+
+.bird:nth-child(5) {
+    transform: scale(.6) translateY(25px);
+}
+
+@keyframes birdsFly {
+    0% {
+        left: -250px;
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-35px);
+    }
+    100% {
+        left: 110%;
+        transform: translateY(10px);
+    }
+}
+
+@keyframes wingLeft {
+    from {
+        transform: rotate(25deg);
+    }
+    to {
+        transform: rotate(-20deg);
+    }
+}
+
+@keyframes wingRight {
+    from {
+        transform: rotate(-25deg);
+    }
+    to {
+        transform: rotate(20deg);
+    }
+}
+
+/* FLOATING LIGHTS */
+
+.floating-light {
+    position: fixed;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: #e7c77b;
+    box-shadow: 0 0 20px #e7c77b;
+    pointer-events: none;
+    animation: floatLight 12s linear infinite;
+    z-index: 1;
+    opacity: .4;
+}
+
+@keyframes floatLight {
+    0% {
+        transform: translateY(100vh) translateX(0);
+        opacity: 0;
+    }
+    20% {
+        opacity: .6;
+    }
+    80% {
+        opacity: .5;
+    }
+    100% {
+        transform: translateY(-100px) translateX(100px);
+        opacity: 0;
+    }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 25px 6%;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .hero {
+        padding-top: 130px;
+    }
+
+    .hero-title {
+        letter-spacing: -1px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .countdown {
+        gap: 15px;
+    }
+
+    .count-item {
+        min-width: 55px;
+    }
+
+    .count-number {
+        font-size: 28px;
+    }
+
+    .count-label {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .button-group {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .primary-button,
+    .secondary-button {
+        width: 230px;
+    }
+
+    .wish-line {
+        gap: 20px;
+    }
+
+    .wish-text {
+        font-size: 18px;
+    }
+
+    .footer {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 400px) {
+    .countdown {
+        gap: 8px;
+    }
+
+    .count-number {
+        font-size: 24px;
+    }
+
+    .count-item {
+        min-width: 48px;
+    }
+
+    .eyebrow {
+        letter-spacing: 3px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="background"></div>
+<div class="background-glow"></div>
+<div class="ambient-glow"></div>
+<div class="stars"></div>
+
+<!-- FLYING BIRDS -->
+
+<div class="bird-layer">
+    <div class="bird-flock">
+        <div class="bird"></div>
+        <div class="bird"></div>
+        <div class="bird"></div>
+        <div class="bird"></div>
+        <div class="bird"></div>
+    </div>
+</div>
+
+<nav class="navbar">
+    <div class="logo">NEW YEAR <span>2027</span></div>
+
+    <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#message">Life</a>
+        <a href="#love">Love</a>
+        <a href="#friends">Friends</a>
+        <a href="#wishes">Wishes</a>
+    </div>
+
+    <a href="#celebrate" class="nav-button">Begin Again</a>
+</nav>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+    <div class="hero-content">
+
+        <p class="eyebrow">A NEW CHAPTER BEGINS</p>
+
+        <h1 class="hero-title">
+            <span class="line-one">Happy New Year</span>
+            <span class="line-two">2027</span>
+        </h1>
+
+        <p class="hero-description">
+            May this year bring you
+            <span>peace, happiness,</span>
+            and beautiful new beginnings.
+            May every dream find its way
+            into reality and every day
+            give you a reason to smile.
+        </p>
+
+        <p class="hero-wish">
+            A heartfelt wish for you and everyone you love.
+        </p>
+
+        <div class="countdown">
+            <div class="count-item">
+                <div class="count-number" id="days">00</div>
+                <div class="count-label">Days</div>
+            </div>
+
+            <div class="count-item">
+                <div class="count-number" id="hours">00</div>
+                <div class="count-label">Hours</div>
+            </div>
+
+            <div class="count-item">
+                <div class="count-number" id="minutes">00</div>
+                <div class="count-label">Minutes</div>
+            </div>
+
+            <div class="count-item">
+                <div class="count-number" id="seconds">00</div>
+                <div class="count-label">Seconds</div>
+            </div>
+        </div>
+
+        <div class="button-group">
+            <button class="primary-button" id="celebrate-button">
+                Celebrate the New Year ✨
+            </button>
+
+            <a href="#message" class="secondary-button">
+                Discover the Message
+            </a>
+        </div>
+    </div>
+
+    <div class="hero-bottom">
+        A MOMENT OF HOPE · A YEAR OF POSSIBILITIES
+        <div class="scroll-line"></div>
+    </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- LIFE -->
+
+<section class="message-section reveal" id="message">
+
+    <p class="section-label">A MESSAGE FROM THE HEART</p>
+
+    <h2 class="section-title">
+        Another year.<br>
+        Another chance to
+        <span>become who we dream of.</span>
+    </h2>
+
+    <p class="section-text">
+        The New Year is not just a change of date.
+        It is a gentle reminder that life is full
+        of possibilities. It is a chance to forgive,
+        to grow, to love a little more deeply,
+        and to appreciate the people who make
+        our world beautiful.
+        <br><br>
+        Wherever you are, whatever you have been
+        through, may this new chapter bring you
+        warmth, courage, and a peace that stays.
+    </p>
+</section>
+
+<!-- LIFE QUOTE -->
+
+<section class="life-section reveal">
+
+    <p class="section-label">A THOUGHT ABOUT LIFE</p>
+
+    <h2 class="life-heading">
+        Life is beautiful<br>
+        <span>because it never stays the same.</span>
+    </h2>
+
+    <p class="life-paragraph">
+        Some days teach us how to smile.
+        Some days teach us how to be strong.
+        And some moments remind us that
+        even the smallest things in life
+        can become our greatest memories.
+        <br><br>
+        As we step into a new year,
+        let us leave behind the things
+        that make our hearts heavy.
+        Let us welcome new dreams,
+        unexpected adventures,
+        and the courage to start again.
+        <br><br>
+        Life does not need to be perfect
+        to be wonderful.
+        Sometimes, all we need is
+        a little hope and someone
+        to share the journey with.
+    </p>
+
+    <p class="life-quote">
+        "Make your life a story worth remembering."
+    </p>
+</section>
+
+<!-- LOVE -->
+
+<section class="love-section reveal" id="love">
+
+    <div class="heart-symbol">♡</div>
+
+    <p class="section-label">A LITTLE SOMETHING ABOUT LOVE</p>
+
+    <h2 class="love-title">
+        May love find you<br>
+        <span>in the most beautiful ways.</span>
+    </h2>
+
+    <p class="love-text">
+        Love is not always about grand gestures
+        or perfect words.
+        Sometimes it is a quiet understanding,
+        a little patience,
+        a simple message asking if you are okay,
+        or someone who chooses to stay
+        when life gets difficult.
+        <br><br>
+        May this year bring you a love
+        that feels safe, honest, and peaceful.
+        A love that respects your dreams,
+        understands your silence,
+        and celebrates the person you are.
+        <br><br>
+        And if you are still waiting for love,
+        may you never forget that your story
+        is still unfolding.
+        Beautiful things take time.
+    </p>
+
+    <p class="life-quote">
+        "The best kind of love feels like home."
+    </p>
+</section>
+
+<!-- FRIENDSHIP -->
+
+<section class="friend-section reveal" id="friends">
+
+    <p class="section-label">TO THE FRIENDS WHO MAKE LIFE BETTER</p>
+
+    <h2 class="friend-title">
+        Here's to friendship<br>
+        <span>that lasts beyond the years.</span>
+    </h2>
+
+    <p class="friend-text">
+        To the friends who made us laugh
+        when we needed it the most.
+        To the ones who listened,
+        who stood beside us,
+        and who made ordinary days
+        feel like something special.
+        <br><br>
+        Some friendships begin with a simple hello
+        and slowly become a beautiful part
+        of our lives.
+        Some people become memories,
+        and some become family.
+        <br><br>
+        May this year bring more honest friendships,
+        more unforgettable conversations,
+        more spontaneous adventures,
+        and more moments that make us say,
+        "I'm glad we met."
+    </p>
+
+    <p class="friend-quote">
+        "Good friends make the journey beautiful."
+    </p>
+</section>
+
+<!-- FAMILY -->
+
+<section class="family-section reveal">
+
+    <p class="section-label">A WISH FOR EVERY HOME</p>
+
+    <h2 class="family-title">
+        May your home be filled<br>
+        <span>with warmth and happiness.</span>
+    </h2>
+
+    <p class="family-text">
+        May the people you love stay close to you.
+        May your family find comfort in one another,
+        strength during difficult times,
+        and joy in the smallest moments.
+        <br><br>
+        May every home be filled with kindness,
+        every heart find peace,
+        and every new morning bring
+        another reason to be thankful.
+    </p>
+</section>
+
+<!-- WISHES -->
+
+<section class="wishes-section reveal" id="wishes">
+
+    <p class="section-label">OUR WISHES FOR YOU</p>
+
+    <h2 class="wishes-heading">
+        May 2027 be filled with
+        <span>beautiful things.</span>
+    </h2>
+
+    <p class="wishes-subtitle">
+        A few simple wishes for a wonderful year ahead.
+    </p>
+
+    <div class="wishes-list">
+
+        <div class="wish-line">
+            <span class="wish-number">01</span>
+            <p class="wish-text">
+                May your heart always find reasons to be happy.
+            </p>
+        </div>
+
+        <div class="wish-line">
+            <span class="wish-number">02</span>
+            <p class="wish-text">
+                May your dreams grow bigger than your fears.
+            </p>
+        </div>
+
+        <div class="wish-line">
+            <span class="wish-number">03</span>
+            <p class="wish-text">
+                May your home be filled with love and laughter.
+            </p>
+        </div>
+
+        <div class="wish-line">
+            <span class="wish-number">04</span>
+            <p class="wish-text">
+                May every challenge teach you something beautiful.
+            </p>
+        </div>
+
+        <div class="wish-line">
+            <span class="wish-number">05</span>
+            <p class="wish-text">
+                May you find peace in the little things.
+            </p>
+        </div>
+
+        <div class="wish-line">
+            <span class="wish-number">06</span>
+            <p class="wish-text">
+                May the people you love always feel close to you.
+            </p>
+        </div>
+
+        <div class="wish-line">
+            <span class="wish-number">07</span>
+            <p class="wish-text">
+                May this year give you memories worth keeping forever.
+            </p>
+        </div>
+
+        <div class="wish-line">
+            <span class="wish-number">08</span>
+            <p class="wish-text">
+                May you find the courage to begin again.
+            </p>
+        </div>
+
+        <div class="wish-line">
+            <span class="wish-number">09</span>
+            <p class="wish-text">
+                May your friendships grow stronger with time.
+            </p>
+        </div>
+
+        <div class="wish-line">
+            <span class="wish-number">10</span>
+            <p class="wish-text">
+                May you never stop believing in beautiful possibilities.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- FINAL -->
+
+<section class="final-section reveal" id="celebrate">
+
+    <p class="section-label">HERE'S TO A BEAUTIFUL FUTURE</p>
+
+    <h2 class="final-title">Happy New Year!</h2>
+
+    <p class="final-description">
+        To new beginnings,
+        unexpected happiness,
+        meaningful friendships,
+        endless possibilities,
+        and all the beautiful moments
+        waiting just around the corner.
+        <br><br>
+        May 2027 be kind to you.
+        May it bring you everything
+        your heart has been quietly hoping for.
+        <br><br>
+        May you laugh a little louder,
+        love a little deeper,
+        dream a little bigger,
+        and live a little more beautifully.
+    </p>
+
+    <button class="primary-button" id="final-celebrate">
+        Make a Wish ✨
+    </button>
+
+    <p class="final-signature">
+        With love, hope & happiness.
+    </p>
+</section>
+
+<footer class="footer">
+
+    <div class="footer-brand">New Year 2027</div>
+
+    <p class="footer-text">
+        Made with love to celebrate new beginnings.
+    </p>
+
+    <p class="footer-text">
+        Wishing everyone a wonderful year ahead.
+    </p>
+</footer>
+
+<script>
+
+/* COUNTDOWN */
+
+const newYearDate = new Date("January 1, 2027 00:00:00").getTime();
+
+function updateCountdown() {
+
+    const now = Date.now();
+    const difference = newYearDate - now;
+
+    if (difference <= 0) {
+        document.getElementById("days").textContent = "00";
+        document.getElementById("hours").textContent = "00";
+        document.getElementById("minutes").textContent = "00";
+        document.getElementById("seconds").textContent = "00";
+        return;
+    }
+
+    const days = Math.floor(difference / 86400000);
+    const hours = Math.floor(difference / 3600000) % 24;
+    const minutes = Math.floor(difference / 60000) % 60;
+    const seconds = Math.floor(difference / 1000) % 60;
+
+    document.getElementById("days").textContent =
+        String(days).padStart(2, "0");
+
+    document.getElementById("hours").textContent =
+        String(hours).padStart(2, "0");
+
+    document.getElementById("minutes").textContent =
+        String(minutes).padStart(2, "0");
+
+    document.getElementById("seconds").textContent =
+        String(seconds).padStart(2, "0");
+}
+
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+
+/* SCROLL REVEAL */
+
+const revealObserver = new IntersectionObserver(
+    entries => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("visible");
+            }
+        });
+    },
+    {
+        threshold: 0.15
+    }
+);
+
+document.querySelectorAll(".reveal").forEach(section => {
+    revealObserver.observe(section);
+});
+
+
+/* FLOATING LIGHTS */
+
+for (let i = 0; i < 20; i++) {
+
+    const light = document.createElement("div");
+
+    light.className = "floating-light";
+
+    light.style.left = Math.random() * 100 + "%";
+
+    light.style.animationDelay = Math.random() * 12 + "s";
+
+    light.style.animationDuration =
+        (8 + Math.random() * 12) + "s";
+
+    document.body.appendChild(light);
+}
+
+
+/* FIREWORKS CANVAS */
+
+const canvas = document.createElement("canvas");
+
+canvas.style.position = "fixed";
+canvas.style.inset = "0";
+canvas.style.width = "100%";
+canvas.style.height = "100%";
+canvas.style.pointerEvents = "none";
+canvas.style.zIndex = "20";
+
+document.body.appendChild(canvas);
+
+const ctx = canvas.getContext("2d");
+
+const particles = [];
+
+function resizeCanvas() {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+}
+
+resizeCanvas();
+
+window.addEventListener("resize", resizeCanvas);
+
+
+/* FIREWORK COLORS */
+
+const colors = [
+    "#e7c77b",
+    "#fff1c2",
+    "#ffffff",
+    "#8ecbff",
+    "#d9a8ff",
+    "#ffb7c5"
+];
+
+
+/* CREATE FIREWORK */
+
+function createFirework(x, y) {
+
+    const color =
+        colors[Math.floor(Math.random() * colors.length)];
+
+    for (let i = 0; i < 80; i++) {
+
+        const angle = Math.PI * 2 * (i / 80);
+
+        const velocity = Math.random() * 4 + 1.5;
+
+        particles.push({
+
+            x: x,
+            y: y,
+
+            vx: Math.cos(angle) * velocity,
+
+            vy: Math.sin(angle) * velocity,
+
+            alpha: 1,
+
+            decay: Math.random() * 0.012 + 0.008,
+
+            gravity: 0.035,
+
+            size: Math.random() * 2 + 1,
+
+            color: color
+
+        });
+    }
+}
+
+
+/* FIREWORK ANIMATION */
+
+function animateFireworks() {
+
+    ctx.clearRect(
+        0,
+        0,
+        canvas.width,
+        canvas.height
+    );
+
+    for (let i = particles.length - 1; i >= 0; i--) {
+
+        const p = particles[i];
+
+        p.x += p.vx;
+
+        p.y += p.vy;
+
+        p.vy += p.gravity;
+
+        p.alpha -= p.decay;
+
+        ctx.globalAlpha = Math.max(p.alpha, 0);
+
+        ctx.fillStyle = p.color;
+
+        ctx.beginPath();
+
+        ctx.arc(
+            p.x,
+            p.y,
+            p.size,
+            0,
+            Math.PI * 2
+        );
+
+        ctx.fill();
+
+        if (p.alpha <= 0) {
+            particles.splice(i, 1);
+        }
+    }
+
+    ctx.globalAlpha = 1;
+
+    requestAnimationFrame(animateFireworks);
+}
+
+animateFireworks();
+
+
+/* RANDOM FIREWORK */
+
+function randomFirework() {
+
+    createFirework(
+        Math.random() * canvas.width,
+        Math.random() * canvas.height * 0.55
+    );
+}
+
+
+/* CELEBRATION */
+
+function celebration() {
+
+    for (let i = 0; i < 6; i++) {
+
+        setTimeout(() => {
+            randomFirework();
+        }, i * 300);
+
+    }
+}
+
+document
+    .getElementById("celebrate-button")
+    .addEventListener("click", celebration);
+
+document
+    .getElementById("final-celebrate")
+    .addEventListener("click", celebration);
+
+
+/* INITIAL FIREWORK */
+
+setTimeout(randomFirework, 1200);
+
+</script>
+
+</body>
+</html>
